@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakura Ramen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./assets/img/sakura_logo.png">
+
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Raleway", sans-serif;
+      }
+
+      html {
+ 	      scroll-behavior: smooth;
+     	}
+
+      .raleway {
+        font-family: "Raleway", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+      }
+
+      .main-container {
+        height: 100vh;
+        background-image: url("./assets/img/hero_bg.jpg");
+        background-size: cover;
+        background-position: bottom;
+      }
+      
+
+      .title-container {
+        position: absolute;
+        top: -80px;
+        left: 0;
+        right: 0;
+        height: 100vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-family: "raleway";
+        font-size: 24px;
+        text-align: center;
+      }
+
+      h1 {
+        font-family: "raleway";
+        font-weight: "bold";
+        font-size: 96px;
+        margin-bottom: 8px;
+      }
+      h2 {
+        color: #9F0908;
+        font-family: "raleway";
+        font-weight: "bold";
+        font-size: 80px;
+        margin-bottom: 8px;
+        text-align: center;
+      }
+      h3 {
+        font-family: "economica";
+        font-size: 56px;
+        font-weight: bold;
+        color: black;
+        margin-bottom: 16px;
+      }
+
+      a:hover {
+        scale: 1.1;
+      }
+
+      .menu {
+        position: absolute;
+        top: 32px;
+        right: 0px;
+        display: flex;
+        align-items: center;
+        padding-right: 160px;
+      }
+
+      .menu a {
+        color: white;
+        text-decoration: none;
+        font-family: "raleway";
+        font-size: 24px;
+        font-weight: "regular";
+        margin-left: 32px;
+        filter: drop-shadow(2px 6px 8px rgba(0, 0, 0, 0.5));
+      }
+      
+
+      .flower-div {
+        position: absolute;
+        top: 32px;
+        padding-left: 160px;
+      }
+      .flower-img {
+        width: 64px;
+        height: 64px;
+      }
+
+      .phone-img {
+        width: 24px;
+        height: 24px;
+        margin-right: 8px;
+      }
+      .call-btn {
+        border-radius: 12px;
+        border: 2px solid;
+        border-color: white;
+        background-color: #bc0826;
+        padding: 8px;
+        display: flex;
+        align-items: center;
+      }
+      .call-btn:hover {
+        background-color: #f30837;
+      }
+
+      .order-sec {
+        margin-top: 120px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+      }
+      .order-img-div {
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%;
+        margin-top: 64px;
+        margin-bottom: 120px;
+      }
+      .order-img {
+        align-items: center;
+        width: 128px;
+        margin-bottom: 16px;
+      }
+      .order-font{
+        font-family: "economica";
+        font-size: 56px;
+        font-weight: bold;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .order-span {
+        display: block;
+        text-align: center;
+      }
+
+      .menu-sec {
+        height: 100%;
+        background-image: url("assets/img/section_our_menu_bg.jpg");
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-size: cover;
+      }
+
+      .h2-our-menu {
+        margin-top: 120px;
+        margin-bottom: 64px;
+      }
+
+      .speise1 {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+      }
+      .speise2 {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 56px;
+        flex-direction: row-reverse;
+      }
+      .speise3 {
+        display: flex;
+        justify-content: flex-start;
+        margin-top: 56px;
+        padding-bottom: 80px;
+      }
+
+      .R-img {
+        width: 352px;
+        height: 352px;
+      }
+
+      .table-div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 80px;
+        margin-right: 80px;
+      }
+
+      table {
+        font-family: "raleway";
+        font-size: 32px;
+        font-weight: bold;
+        color:#675E54;
+      }
+
+      
+      tr td:first-child {
+        padding-right: 176px;
+      } 
+
+      .maps {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "raleway";
+        font-size: 24px;
+        margin-bottom: 64px;
+        text-align: center;
+        }
+
+      .h2maps {
+        display: flex;
+        justify-content: center;
+      }
+      .map-icon {
+        width: 24px;
+        height: 24px;
+        margin-right: 8px;
+      }
+
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        background-color: #0A141E;
+        align-items: center;
+        height: 144px;
+        /* margin-top: 8px; */
+      }
+      .footer-left {
+        padding-left: 160px;
+      }
+      .flower-img-text {
+        height: 44px;
+        width: 300px;
+      }
+      .footer-right {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 160px;
+      }
+      
+      .social-img {
+        width: 40px;
+        height: 40px;
+        margin-left: 16px;
+      }
+
+      .iframe {
+        width: 100%;
+        height: 450px;
+        border: 0;
+        
+      }
+
+      @media (max-width: 1012px) {
+        .hide-mobile {
+          display: none;
+        }
+        .flower-div {
+          padding-left: 24px;
+        }
+        .menu {
+          padding-right: 24px;
+        }
+        .menu a {
+          font-size: 20px;
+        }
+        
+        .order-font {
+          font-size: 32px;
+        }
+        .order-img {
+          width: 112px;
+        }
+        h2 {
+          font-size: 64px;
+        }
+        .h2-our-menu {
+          margin-top: 96px;
+          margin-bottom: 48px;
+        }
+        h3 {
+          font-size: 32px;
+        }
+        table {
+          font-size: 24px;
+        }
+        .speise3 {
+          padding-bottom: 96px;
+        }
+        .maps {
+          font-size: 20px;
+          margin-bottom: 48px;
+        }
+        .footer-left {
+          padding-left: 24px;
+        }
+        .footer-right {
+          padding-right: 24px;
+        }
+        .margin-mobile {
+          margin-top: 50px;
+          margin-bottom: 50px;
+        }
+        
+      }
+
+      @media (max-width: 910px) {
+        .mobile-direction {
+          flex-direction: column;
+          align-items: center;
+          padding-left: 16px;
+          padding-right: 16px;
+      }
+      .table-div {
+        margin-left: 0px; 
+        margin-right: 0px; 
+      }
+      }
+      
+
+
+      @media (max-width: 590px) {
+      .order-img-div {
+          flex-direction: column;
+          margin-top: 48px;
+          margin-bottom: 96px;
+        }
+      }
+
+      
+
+      @media (max-width: 531px) {
+
+        .flower-img {
+          width: 40px;
+          height: 40px;
+        }
+        .flower-div {
+        padding-left: 16px;
+        }
+        .menu {
+        padding-right: 16px;
+        }
+        .menu a {
+          font-size: 16px;
+        }
+        h1 {
+          font-size: 44px;
+        }
+        .title-container {
+          font-size: 16px;
+        }
+        h2 {
+          font-size: 40px;
+        }
+        .margin-mobile {
+        margin-top: 32px;
+        margin-bottom: 32px;
+        }
+        .order-img-div {
+        margin-top: 32px;
+        margin-bottom: 72px;
+        }
+        .order-sec {
+          margin-top: 72px;
+        }
+        .mobile-direction {
+          flex-direction: column;
+          align-items: center;
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .h2-our-menu {
+        margin-top: 72px;
+        margin-bottom: 48px;
+        }
+        .speise2 {
+          margin-top: 32px;
+        }
+        .speise3 {
+          margin-top: 32px;
+          padding-bottom: 72px;
+        }
+        
+        .R-img {
+          width: 300px;
+          height: 300px;
+        }
+        .maps {
+          font-size: 16px;
+          margin-bottom: 40px;
+        }
+        .footer {
+          height: 86px;
+        }
+        .footer-left {
+          padding-left: 16px;
+          content: url("assets/img/sakura_logo.png");
+          height: 40px;
+        }
+        .footer-right {
+          padding-right: 16px;
+        }
+        .social-img {
+          width: 32px;
+          height: 32px;
+          margin-left: 14px;
+        }
+
+      }
+
+
+      @media (max-width: 420px) {
+        table {
+          font-size: 22px;
+        }
+      }
+
+      @media (max-width: 405px) {
+        tr td:first-child {
+        padding-right: 100px;
+      }
+      }
+      
+
+      
+      @media (max-width: 350px) {
+        .R-img {
+          width: 270px;
+          height: 270px;
+        }
+      }
+
+      @media (max-width: 330px) {
+        tr td:first-child {
+        padding-right: 90px;
+      }
+      }
+
+
+    </style>
+  </head>
+
+
+
+  <body>
+
+  <div>
+
+
+    <div class="main-container">
+
+
+      <div class="title-container">
+        <h1>SAKURA RAMEN</h1>
+        THE BEST RAMEN IN TOWN
+      </div>
+
+
+        <div class="flower-div">
+          <img class="flower-img" src="./assets/img/sakura_logo.png" />
+        </div>
+
+        <div class="menu">
+          <a class="hide-mobile" href="#ordering">MENU</a>
+          <a class="hide-mobile" href="#location">LOCATIONS</a>
+          <a class="hide-mobile" href="">ABOUT</a>
+          <a href="tel:017654564534" class="call-btn">
+              <img class="phone-img" src="./assets/img/phone.png" />0176 54564534
+              </a>
+        </div>
+
+    
+    </div>
+
+
+
+      <div class="order-sec">
+        <h2>HOW TO ORDER</h2>
+
+        <div class="order-img-div">
+
+            <div class="order-font"><img class="order-img" src="./assets/img/noodle.png" />Pick your<br><span class="order-span">noodle</span></div>
+            <div class="order-font margin-mobile"><img class="order-img" src="./assets/img/broth.png" />Pick your<br><span class="order-span">broth</span></div>
+            <div class="order-font"><img class="order-img" src="./assets/img/egg.png" />Add your<br><span class="order-span">toppings</span></div>
+    </div>
+  </div>
+
+
+
+
+
+    <div class="menu-sec" id="ordering">
+        
+        <div class="h2-our-menu">
+          <h2>OUR MENU</h2>
+        </div>
+        
+
+        <div class="speise1 mobile-direction">
+            <img class="R-img" src="./assets/img/R1.png">
+            
+            <div class="table-div">
+              <h3>Tonkatsu Ramen</h3>
+            <table>
+              
+              <tr>
+                 <td>CHICKEN</td> 
+                 <td>11.95 €</td> 
+              </tr>
+              <tr>
+                 <td>BEEF</td> 
+                 <td>12.95 €</td>
+              </tr>
+              <tr>
+                 <td>SHRIMP</td> 
+                 <td>13.95 €</td>
+              </tr>
+            </table>
+            </div>
+          </div>
+
+
+            <div class="speise2 mobile-direction">
+                <img class="R-img" src="./assets/img/R2.png">
+                
+                <div class="table-div">
+                  <h3>Spicy Miso Ramen</h3>
+                <table>
+                  
+                  <tr>
+                     <td>CHICKEN</td> 
+                     <td>11.95 €</td> 
+                  </tr>
+                  <tr>
+                     <td>BEEF</td> 
+                     <td>12.95 €</td>
+                  </tr>
+                  <tr>
+                     <td>SHRIMP</td> 
+                     <td>13.95 €</td>
+                  </tr>
+                </table>
+                </div>
+              </div>
+
+
+                <div class="speise3 mobile-direction">
+                    <img class="R-img" src="./assets/img/R3.png">
+                    
+                    <div class="table-div">
+                    <h3>Shio Ramen</h3>
+                    <table>
+              
+                      <tr>
+                         <td>CHICKEN</td> 
+                         <td>11.95 €</td> 
+                      </tr>
+                      <tr>
+                         <td>BEEF</td> 
+                         <td>12.95 €</td>
+                      </tr>
+                      <tr>
+                         <td>SHRIMP</td> 
+                         <td>13.95 €</td>
+                      </tr>
+                    </table>
+                  </div>
+
+                    </div>
+
+    </div>
+        
+      
+
+
+
+
+
+
+  <div id="location">
+
+    <div class="h2maps">
+    <h2>FIND US AT</h2>
+    </div>
+
+    <div class="maps">
+      <img class="map-icon" src="./assets/img/map_marker.png">
+      Kapuzinerstraße 31, München, 80337
+    </div>
+
+      
+    <iframe class="iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2663.2079675910195!2d11.558628375917015!3d48.125512652001596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ddf44d01affc5%3A0xe7a07e0710be63e8!2sKapuzinerstra%C3%9Fe%2031%2C%2080337%20M%C3%BCnchen!5e0!3m2!1sde!2sde!4v1741625681194!5m2!1sde!2sde" 
+      allowfullscreen="" loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+    
+
+  </div>
+
+
+
+  <div class="footer">
+
+<div class="footer-left">
+<img class="flower-img-text" src="./assets/img/sakura_ramen_logo_and_text.png">
+</div>
+
+
+
+<div class="footer-right">
+<a href="https://www.tripadvisor.com/" target="_blank"><img class="social-img" src="./assets/img/tripadvisor_logo.png"></a>
+<a href="https://www.facebook.com/" target="_blank"><img class="social-img" src="./assets/img/facebook_logo.png"></a>
+<a href="https://www.instagram.com/" target="_blank"><img class="social-img" src="./assets/img/instagrram_logo.png"></a>
+
+  </div>
+
+
+
+
+
+
+    </div>
+  </body>
+</html>
